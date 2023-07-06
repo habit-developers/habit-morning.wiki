@@ -7,7 +7,7 @@
 5. 인당 스크럼 시간은 3분 이내로 하며 전체 스크럼 시간은 30분 내외를 유지한다.
   - 30분 내외로 스크럼이 끝나면, 눈치보지말고 채팅창에 `공부하러 갈게요~` 남기고 학습하러 가기!
 6. 불참하는 경우, 스크럼 시작전까지 이슈를 등록하여 팀원들에게 알린다.
-  - 자세한 사항은 [이슈탭 예시](https://github.com/habit-developers/habit-morning/issues/1) 참고
+  - 자세한 사항은 [불참 이슈 작성 예시](https://github.com/habit-developers/habit-morning/issues/1) 참고
 
 # 💻 스크럼 작성 방법
 
